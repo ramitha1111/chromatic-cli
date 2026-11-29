@@ -34,7 +34,7 @@ jobs:
     needs: pack
     runs-on: ${{ matrix.runs-on }}
     strategy:
-      fail-fast: false
+      fail-fast: true
       matrix:
         include:
           - name: yarn
