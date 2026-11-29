@@ -1,6 +1,7 @@
 name: Smoke test
 
 on:
+  workflow_dispatch:
   workflow_call:
     secrets:
       SMOKE_TESTS_CHROMATIC_PROJECT_TOKEN:
